@@ -1,3 +1,0 @@
-# trfnfkju
-
-Hello World
